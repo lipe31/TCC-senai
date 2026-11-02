@@ -350,7 +350,7 @@ MonoBehaviour:
   correctRotation:
   - 0
   isPlaced: 0
-  gameManager: {fileID: 0}
+  gameManager: {fileID: 1520377136}
 --- !u!212 &4771721
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -640,7 +640,7 @@ MonoBehaviour:
   correctRotation:
   - 180
   isPlaced: 0
-  gameManager: {fileID: 0}
+  gameManager: {fileID: 1520377136}
 --- !u!212 &99833888
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -872,7 +872,7 @@ MonoBehaviour:
   - 270
   - 90
   isPlaced: 0
-  gameManager: {fileID: 0}
+  gameManager: {fileID: 1520377136}
 --- !u!212 &235616489
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1795,7 +1795,7 @@ MonoBehaviour:
   - 270
   - 90
   isPlaced: 0
-  gameManager: {fileID: 0}
+  gameManager: {fileID: 1520377136}
 --- !u!212 &726927820
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1943,7 +1943,7 @@ MonoBehaviour:
   - 270
   - 90
   isPlaced: 0
-  gameManager: {fileID: 0}
+  gameManager: {fileID: 1520377136}
 --- !u!212 &779068609
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2159,7 +2159,7 @@ MonoBehaviour:
   - 270
   - 90
   isPlaced: 0
-  gameManager: {fileID: 0}
+  gameManager: {fileID: 1520377136}
 --- !u!212 &880317671
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2353,7 +2353,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Voc\xEA n\xE3o desperdi\xE7ou uma gota d'\xE1gua!!"
+  m_text: "N\xE3o caiu nem uma gota!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3525,7 +3525,7 @@ MonoBehaviour:
   correctRotation:
   - 270
   isPlaced: 0
-  gameManager: {fileID: 0}
+  gameManager: {fileID: 1520377136}
 --- !u!212 &1431180957
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -3673,7 +3673,7 @@ MonoBehaviour:
   - 270
   - 90
   isPlaced: 0
-  gameManager: {fileID: 0}
+  gameManager: {fileID: 1520377136}
 --- !u!212 &1439803978
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -4122,7 +4122,7 @@ MonoBehaviour:
   - 270
   - 90
   isPlaced: 0
-  gameManager: {fileID: 0}
+  gameManager: {fileID: 1520377136}
 --- !u!212 &1589699107
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -4960,7 +4960,7 @@ MonoBehaviour:
   - 0
   - 180
   isPlaced: 0
-  gameManager: {fileID: 0}
+  gameManager: {fileID: 1520377136}
 --- !u!212 &1913280964
 SpriteRenderer:
   m_ObjectHideFlags: 0
