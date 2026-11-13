@@ -11,7 +11,7 @@ public class SpawnFogo : MonoBehaviour
     void Start()
     {
         // Cria um fogo a cada 1 segundo
-        InvokeRepeating(nameof(CriarFogo), 0f, 1.5f);
+        InvokeRepeating(nameof(CriarFogo), 0f, 1f);
     }
 
     void CriarFogo()
