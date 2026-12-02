@@ -8,6 +8,8 @@ public class PlayerMovement : MonoBehaviour
     [Header("Configurações")]
     public float moveSpeed = 5f;
 
+    public Animator animator;
+
     private Rigidbody2D rb;
     private SpriteRenderer spriteRenderer;
     private Vector2 moveInput;
@@ -24,6 +26,8 @@ public class PlayerMovement : MonoBehaviour
         moveInput.y = Input.GetAxisRaw("Vertical");
 
         moveInput = moveInput.normalized;
+        
+        animator.SetBool("Walking", moveInput.magnitude > 0);
 
         if (moveInput.x < 0)
         {
